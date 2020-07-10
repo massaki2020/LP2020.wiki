@@ -13,5 +13,4 @@ Bem vindo ao ambiente de Teste GIT HUB prof. Massaki
 
 **Título 02**
 
-- All provided templates are in the nested namespace tao::seq.
 Este texto é apenas para teste de desenvolvimento de minha home page giy hub.
